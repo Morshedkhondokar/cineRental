@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --container-padding: 1.5rem;
+  --color-primary: #00d991;
+}
+
+@utility container{
+  margin-inline: auto;
+  padding-inline: var(--container-padding);
+}
+
